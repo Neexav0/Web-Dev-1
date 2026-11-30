@@ -58,5 +58,5 @@ function runQuiz() {
     alert(`Quiz Over! Your final score is ${score} out of ${total}.\n${getScoreMessage(score, total)}`);
 }
 
-// Wait half a second so the heading shows before the first popup
+
 setTimeout(runQuiz, 500);
