@@ -122,3 +122,18 @@ else{
     console.log("Fail Hogaya Dalla");
 }
 console.log("*****************************************");
+
+
+
+
+const students = [ "Makima", "Power", "Denji", "Aki", "Kishibe" ];
+console.log("Students");
+console.log(students);
+console.log(students.length);
+console.log(students[2]);
+console.log(students[students.length - 1]);
+console.log("*****************************************");
+
+
+
+
