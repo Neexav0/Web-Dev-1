@@ -101,7 +101,7 @@ console.log("*****************************************");
 const marks = 995;
 console.log("----------STUDENT GRADE----------");
 if(marks >100){
-    console.log("Oh My God! You are the 6th child of Albert Einstein. You deserve your parents love because it's clear you didn't get any. ");
+    console.log("Oh My God! You are the 6th child of Albert Einstein. You want your parents to love you back because it's clear you didn't get any. ");
 }
 else if(marks >= 90){
     console.log("Grade: A+");
@@ -137,3 +137,42 @@ console.log("*****************************************");
 
 
 
+/** making last second product as first product */
+const lastSecondProduct = students[students.length - 2];
+students[0] = lastSecondProduct;
+console.log("Students after the changes:");
+console.log(students);
+console.log("*****************************************");
+
+
+
+
+
+/** deleting the first product and last product and adding a new product */
+students.shift();
+students.pop();
+students.push("Makima");
+console.log("Students after the changes:");
+console.log(students);
+console.log("*****************************************");
+
+
+
+/**loops in js */
+for(let i = 0; i < students.length; i++){
+    console.log(students[i]);
+}
+console.log("*****************************************");
+
+
+/*print even numbers from array using filter method */
+const numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+const evenNumbers = numbers.filter(num => num % 2 === 0);
+console.log("Even numbers:", evenNumbers);
+console.log("*****************************************");
+
+
+/**return the sum of array */
+const sum = numbers.reduce((acc, num) => acc + num, 0);
+console.log("Sum of numbers:", sum);
+console.log("*****************************************");
